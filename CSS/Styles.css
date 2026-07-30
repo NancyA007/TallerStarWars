@@ -3,19 +3,116 @@
     padding: 0;
     box-sizing: border-box;
     font-family: "Exo 2", sans-serif;
-    /*background-image: url(../Images/Background.jpg);
-    background-repeat: no-repeat;
-    background-size: cover;
-    background-position: center;
-    background-attachment: fixed;*/
 }
 
 body {
-    background-color: #303030;
+    background-image: url(../Assets/Images/Background.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 100px;
+}
+
+.navbar {
+    top: 0;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    padding: 0.5rem 2rem;
+    color: white;
+    position: fixed;
+    border-bottom: 1px solid #c4a000;
 }
 
 .Logo {
-    mix-blend-mode: multiply;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+/* Enlaces de navegación (Escritorio por defecto) */
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00adb5;
+}
+
+/* Botón Hamburguesa (Oculto en pantallas grandes) */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 21px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.hamburger span {
+    height: 3px;
+    width: 100%;
+    background-color: white;
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+/* Estilos para móviles */
+    @media (max-width: 768px) {
+        .hamburger {
+            display: flex; /* Se muestra el botón en móviles */
+        }
+
+        .nav-links {
+            position: absolute;
+            top: 60px; /* Ajusta según la altura de tu navbar */
+            left: 0;
+            width: 100%;
+            background-color: #1a1a1a;
+            flex-direction: column;
+            align-items: center;
+            gap: 2rem;
+            padding: 2rem 0;
+        /* Efecto de ocultar desplegando hacia arriba */
+            transform: translateY(-150%);
+            transition: transform 0.4s ease-in-out;
+        }
+
+        /* Clase que activa JavaScript al hacer clic */
+        .nav-links.active {
+            transform: translateY(0);
+        }
+
+    /* Animación opcional para convertir las rayas en una "X" */
+        .hamburger.active span:nth-child(1) {
+            transform: translateY(9px) rotate(45deg);
+        }
+        .hamburger.active span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger.active span:nth-child(3) {
+            transform: translateY(-9px) rotate(-45deg);
+        }
+    }
+
+.LogoImg{
+    width: 80px;
+    height: 80px;
+    filter: invert(1);
 }
 
 .Inicio {
