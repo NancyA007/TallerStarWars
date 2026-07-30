@@ -12,15 +12,24 @@
 </head>
 <body>
     <header>
-        <div>
-            <img src="Assets/Images/Logo.png" class="Logo">
-            <form role="search">
-                <input type="text" placeholder="🔍 Search...">
-                <button>
-                    <img src="">
-                </button>
-            </form>
-        </div>
+        <nav class="navbar">
+            <div class="logo"><img src="Assets/Images/Logo.svg" class="LogoImg"></div>
+
+            <!-- Botón Hamburguesa -->
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Lista de Enlaces -->
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Portafolio</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
     </header>
     <main>
         <article class="Inicio">
@@ -32,7 +41,7 @@
                     <img src="Assets/Images/movie.svg" class="Category">
                     <div class="">Películas</a></div>
                 </a></article>
-                <article class="Categorie-Card"><a href=""></a>
+                <article class="Categorie-Card"><a href="">
                     <img src="Assets/Images/planet.svg" class="Category">
                     <div class="">Planetas</div>
                 </a></article>
@@ -96,5 +105,6 @@
             </div>
         </section>
     </main>
+    <script src="JavaScript/UI.js"></script>
 </body>
 </html>
