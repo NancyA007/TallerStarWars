@@ -8,28 +8,33 @@
     <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="CSS/Styles.css">
     <link rel="stylesheet" href="CSS/Card.css">
+    <link rel="stylesheet" href="CSS/Responsive.css">
     <title>Taller No. 2 - Star Wars</title>
 </head>
 <body>
     <header>
         <nav class="navbar">
-            <div class="logo"><img src="Assets/Images/Logo.svg" class="LogoImg"></div>
-
-            <!-- Botón Hamburguesa -->
+            <div><img src="Assets/Images/Logo.svg" class="LogoImg"></div>
+            <div class="Search-bar">
+                <input type="text" placeholder="Search..." id="searchInput">
+                <button type="button" class="BotonFiltro">
+                    <img src="Assets/Images/TheEmpireStrikesBack.jpg" alt="Filtro" width="20" height="20">
+                </button>
+            </div>
             <button class="hamburger" id="hamburger" aria-label="Abrir menú">
                 <span></span>
                 <span></span>
                 <span></span>
             </button>
-
-            <!-- Lista de Enlaces -->
             <ul class="nav-links" id="nav-links">
-                <li><a href="#">Inicio</a></li>
-                <li><a href="#">Servicios</a></li>
-                <li><a href="#">Portafolio</a></li>
-                <li><a href="#">Contacto</a></li>
+                <li><a href="#Films">Películas</a></li>
+                <li><a href="#People">Personajes</a></li>
+                <li><a href="#Planets">Planetas</a></li>
+                <li><a href="#Species">Especies</a></li>
+                <li><a href="#Vehicles">Vehículos</a></li>
+                <li><a href="#Starships">Naves</a></li>
             </ul>
-        </nav>
+        </nav>        
     </header>
     <main>
         <article class="Inicio">
@@ -37,13 +42,23 @@
             <div>Más allá de las películas, el universo se extiende a series de televisión (The Mandalorian, Andor, Ahsoka), animación (The Clone Wars, Rebels), videojuegos y novelas.</div>
             <div>Conoce más sobre Star Wars en los siguientes enlaces: </div>
             <section class="Categories-Grid">
-                <article class="Categorie-Card"><a href="">
-                    <img src="Assets/Images/movie.svg" class="Category">
-                    <div class="">Películas</a></div>
+                <article class="Categorie-Card"><a href="#Films">
+                    <div>Películas</div>
                 </a></article>
-                <article class="Categorie-Card"><a href="">
-                    <img src="Assets/Images/planet.svg" class="Category">
+                <article class="Categorie-Card"><a href="#People">
+                    <div class="">Personajes</div>
+                </a></article>
+                <article class="Categorie-Card"><a href="#Planets">
                     <div class="">Planetas</div>
+                </a></article>
+                <article class="Categorie-Card"><a href="#Species">
+                    <div class="">Especies</div>
+                </a></article>
+                <article class="Categorie-Card"><a href="#Vehicles">
+                    <div class="">Vehículos</div>
+                </a></article>
+                <article class="Categorie-Card"><a href="#Starships">
+                    <div class="">Naves</div>
                 </a></article>
             </section>
         </article>
